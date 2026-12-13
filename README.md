@@ -69,3 +69,9 @@ Microprocessor Lab - Simple examples (the easiest way) with **Proteus** and **Co
 ### [BARGRAPH COUNTER 0-255](P16-BARGRAPH_COUNTER.c)
 
 ![Circuit](img/16.png)
+
+## License
+
+Copyright (c) 2023–2026 Mohammad Hadadpour (`whoismh11`).
+
+Licensed under the GNU Affero General Public License v3.0 (GNU AGPLv3). See [LICENSE](LICENSE) for details.
